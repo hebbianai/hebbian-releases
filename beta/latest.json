@@ -1,27 +1,27 @@
 {
   "channel": "beta",
-  "version": "0.3.72",
-  "pub_date": "2026-12-26T17:00:21.914Z",
+  "version": "0.3.73",
+  "pub_date": "2026-12-26T18:50:33.885Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWxBU1JIbG0xM0RCNUwrb3hQTU4yVjVmWWFtd05WOEJ4em9aUGZ0aWhpNlJuM0xlVVpHcVBZeHlOWW4zZ2wzU0J1WWptSjl3b3YxOU1rVTYrUC9ocVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA0MzQwCWZpbGU6RHVyZS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjcyCkQxYlBQbjRRc09EUTBudUY2TER0aWZ1aU9hN0VpSlpZd1NXRWNyeWdIT1JxLzJUWmUwdkdLYzY5ZjlycSsyM2Z0azd3dTJ2VlpnaW9LTDBrajBlcEFBPT0K",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.72/Dure.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRW5TcHdtbWQ4Ni9uaDY2OCtENWFxK2xGN3ozSjY2dGQ3MitTcUJXdEh2QzUxRERubjUrWENjMU5wZ3pHSWEwRjFUOUhhdjg5V0Jjek05bmFBeW9iYVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEwOTY4CWZpbGU6RHVyZS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjczCkxnbnlRRmwwNDdOMDlQRnMwdUVVTFRYNmF2SXNnc25VMFhTRWhEQ1BzM1VoR3o5QytpTlJQS3hqZmpFWC91QjFVSDZSYktwOWRqUS9pY1B4RW82SkR3PT0K",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.73/Dure.app.tar.gz"
     },
     "linux-aarch64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWsvYnpiRUV1bkY1aUtnbDlxYWIxeis4L1RLckkyOU1rRWJFeXNOVXo5VzNXUlliUlhES1JlSXU0RmNEeWlMTW42ZThjK2Q1UUpTcjdkQW1YeDV4bFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAzOTUyCWZpbGU6RHVyZV8wLjMuNzJfYWFyY2g2NC5BcHBJbWFnZQpEblpqckdxSUJUcXZHeDBoZU1KWjRTRHQrdGc0bkZud1dTU0U3Q2didm9qVlAxMDN0V0xaSWtuWnBNZlQ0bC9XM1k2YjZqTDZtYXVVSjZyOEoyd3BCQT09Cg==",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.72/Dure_0.3.72_aarch64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWhuU2FRQ3ZQUDVxUUVPdjdKOXU3YWlMQjRJcVgwcHZTLzhVRTAwdUpRWjNObEhpVUFub3o3bnFhNndsM2hZL281dHBmcFlvckgraGJKbXBMcXZVSGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMTg1CWZpbGU6RHVyZV8wLjMuNzNfYWFyY2g2NC5BcHBJbWFnZQo1blUrcXVTSzl0eWpuTXVjb1pxSFlKeDhIalhuTGh4dzN1SnFMYXFiSEFScExzRG5ad095bDhOVWIrN0RENTZYZ3RqSDVNNjU0OGdDZDJPVXJvdTlEdz09Cg==",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.73/Dure_0.3.73_aarch64.AppImage"
     },
     "linux-aarch64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWxPQXlnd3MwaTJqQ3ExNE93NlAvNkRUbEdtT0t3M0R2QmVNS3poSDlzU3Uvb1J1SXMyTC9qNEdEU2tIVXIwM3dtN0VleXc3NU03a3hGUTgyWmdJN2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAzOTUzCWZpbGU6RHVyZV8wLjMuNzJfYXJtNjQuZGViCktoWmFUWWJjRENMVFJlYlk4WEkzT1dUcXFlL3N0K0FJcnJKLzNhc0ZxYXVFaTR4MWRVN1Q2RzJFaGpTejFISU5lMGNnY2FIQW5HUEFGVUZEZ1p1Q0JBPT0K",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.72/Dure_0.3.72_arm64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWtjaFZTaXRPK00xZEIxalNKUktibFhPejZ0WWpkSFdSMUV2SHZ1YXFJMFF3ZFBDcHlWdnQ5c2FWZXdkb3V4WW02Rm4wTlY2S3d2Q0RaZUhLSyt6VEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMTg3CWZpbGU6RHVyZV8wLjMuNzNfYXJtNjQuZGViCk5Cbyt6cmJqeFpvN1luejVMUWo4SWFqNDlrWkN2Q1NYMjNMVTRXekp6UjNNWjlZOUcwa2NvTlRKclYwMU02ZklpMWo4RVRLbjZDeDJEL3JhcHZKUURBPT0K",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.73/Dure_0.3.73_arm64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXRWWUdxYkVpQUQxOVlVZjcvbWFnV21LK0ZIb3Y4U0RiSFc3eVlySDBXbmlwNXJsNkZGdFJITW5xSVc4empOQmowby9GaExHTU9uOUp2M2JTQ0RCYkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAzOTU0CWZpbGU6RHVyZV8wLjMuNzJfYW1kNjQuQXBwSW1hZ2UKU0tQbVAvRG4yZlJYNEpTY20zRkt2RlM0cWwvNm40ZEMwUmJJWFRNWHpDSkNsb1pRc1dMNkwvZThPMkRLMHh6Y3E1VElNL1drSlE4aDJneU5Zb3d6Qmc9PQo=",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.72/Dure_0.3.72_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXQxOXo4ekxsU2xjWGxFUmFxTU1wcndBSG1YLzZuUWNtc3NleHN5ZU02ODk2NFNwZDNXd3VlOWg2TlFTMDl3UUNkWHhQbTFjZVhYMjQyWEw3eVE3bEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMTg3CWZpbGU6RHVyZV8wLjMuNzNfYW1kNjQuQXBwSW1hZ2UKWWlCWDI5T2lrSlQ2ekgzMzlnOHNZUzdQZDROQ3NjOTA0T014MHJHbWFOaVFmSUgyUjVpbEd3MklkdHVvTFB6WXZzOUVmS2dGdW82bHBnY2xKY3lIQ2c9PQo=",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.73/Dure_0.3.73_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXB0SG5hT1JiSzhQWGJMbktOY0pneU5aMWVIU1dHS0MrUkN1OUlkemZNREEyNnQrZEk4cmhpV09OUitKV0pDbHFTd3NpRVdCVVQ2T2xNQ2MvaW8vMndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAzOTU1CWZpbGU6RHVyZV8wLjMuNzJfYW1kNjQuZGViCnlWU3JJekxCa3MyNDhEOXJMaks2K1UyWXRwbEgyUlh5dUtvcUFnTnFLMk5TbzZUWDZ0UlZGSEN4RlNwcEFTdVFXY00wR0UzMHNZUVNEamJUUG5rT0RnPT0K",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.72/Dure_0.3.72_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWdRQXFRQkpFSXYwb2Jnbjc1akQ4LzlVb1VxcjdzVFI3QWRta3RrMXZBVlExSkR1QWVDUlE2R0FoYkxuaFk3eFk4YVlpeWgwSVNNRzZVdkFXOGNoaXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMTg5CWZpbGU6RHVyZV8wLjMuNzNfYW1kNjQuZGViCjlLcTV4Ny90NmVuS1FvRWRnR3I2N09EL0l5bzI0a25lRW5JZjNsN3hlU2RKOWU5VEdKMGxMbmFyS253bE4yN2RRckFtYUJDdFljT2xrQ2c5c0lweURnPT0K",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.73/Dure_0.3.73_amd64.deb"
     }
   }
 }
