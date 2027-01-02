@@ -1,27 +1,3335 @@
 {
   "channel": "beta",
-  "version": "0.3.187",
-  "pub_date": "2027-01-02T16:32:24.404Z",
+  "version": "0.3.188",
+  "pub_date": "2027-01-02T18:06:27.346Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWlZK3ByR21KRzRUSHMxS1A3VStvV0Fyc293SGJyTjVuRXVzZG9pZmhrUkc0dnJKNzF2Q3pQZjkwVFlRbUxpdytVbFJZSHVTZ3Q5VldQOHphdlRUUlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA3NDkwCWZpbGU6RHVyZS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjE4NwprWFdENk5EMTI5bXJ0ZGRzanRXNDBGaHlDZkJWSngyL0VackxQMW5WREttOGNvYVYyenFGS1hWTTROWWJRRWhXci9saEtnRm1qTFZCWVI5aDUzWEhEUT09Cg==",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.187/Dure.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXZjdTVlcGFONElGRkwwM25tOGs5MjJ6d0xRV1A4NDdiWlRxRVBPbDdnYVAyRkFjY21aTWRNa0RacDh1aHNDSmhZdTA5OFZmMVJieDhGb1YzbzdBOFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEzMTI3CWZpbGU6RHVyZS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjE4OAo3MmJzZzAwaGNZeUQ2R3ZFWlhZaHZCNkhHYjBocCtDV0JYbXJ0aWhQWHFYQzlYdEFSVlEvT1ZtYm5WV2grYjhZbldzT3ZSR2lseGhxR1RNMW9MWWlDQT09Cg==",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.188/Dure.app.tar.gz"
     },
     "linux-aarch64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXJ4RUhMTW9mbUw1TTVqV1EvVlg2MklwUVQwWmdDSmhES3JwYVdpS2ZMY2FvUWErRlBZTkhXdERIbW5vVkxTMUtpNXQ1Umd3UHc2MzMzd0JvTUhaclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEwNjY3CWZpbGU6RHVyZV8wLjMuMTg3X2FhcmNoNjQuQXBwSW1hZ2UKUUk0ZXVkZU9kN2ZMWjhQZGVSMTVYcjJieGRPUXpTWThyM3NrVTZNMEI3UVl3ZDA2WVhUa0pIdkxTSlIrZXJldVlleFNmS1ArSGpaQzFZL2pKS1M0QlE9PQo=",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.187/Dure_0.3.187_aarch64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWtiOWpkSUJ2c0RRL1NuMWNaNWFRNk50eTRkMCswQ1hCYk8za1JsNEhJWk5seGhiTmlXYmt0RzdrTTN4VkFUTGtYQTdQL28vMjI0NDIweCtZbGxSM2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE0MjI3CWZpbGU6RHVyZV8wLjMuMTg4X2FhcmNoNjQuQXBwSW1hZ2UKNW5aOE1KY2RFUkE0ekh0Ti9mZmJRM09EMEJyVzQvWmkzN1hXUWRuNjNnQjFwck4veXgxOUE4L2hCajU4MVJTYmZVeTNzNE1zQys0Zms1aXZtYW83RFE9PQo=",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.188/Dure_0.3.188_aarch64.AppImage"
     },
     "linux-aarch64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXN5NGc2L0h0VmNHVXpkNnE2dWlxZDNXYVJaaVRwcDhNKzE4M1RZc2t0b2xhcWtvZ0RNbFE4SExUVU9ZU1JBYmNEZGRUa0NNcUNRdEswNU9oZUVxL3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEwNjY4CWZpbGU6RHVyZV8wLjMuMTg3X2FybTY0LmRlYgpmQkI5UmdqbCtRcldlUWNHK1paREhOblRDeEFXQXRHWUpDekVRNEh1TllqbFduT2xDaXlldVBYWUxFQ0FnTlpaV3BzUFU0N1VTQXZTdE5wUlJLQjVEQT09Cg==",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.187/Dure_0.3.187_arm64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRW5BMys3Sk9pWm1RZVlxSWd0SDA3UC96ZHVldWxYSitkZCtsUWxLVGZibUp5c0ZOMXhIQm9jdEVnNEZMUGVKN1J4NjliVk8rb2plTVRnK0JKamQ4YlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE0MjI4CWZpbGU6RHVyZV8wLjMuMTg4X2FybTY0LmRlYgovbkt0MFpJbFp6dm84ekdidFB5N2MzRTJ1TFRnYUQ3ZlZrTitGSWdWWjFmeUJTcVJJY0E1andnL1MzbjdLWVRRWEJ2ZG56YXZnZExqa0JSWjg2VHBCdz09Cg==",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.188/Dure_0.3.188_arm64.deb"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWtwblQ2OFlyMFVLc2Y2VkFoL3VVWmVsSUFGS3BldmhhdzBKQ1RWSGRxdTV1dlRiSkI0R003blJuRUNneGhqOGRiTjRYRzM1cythcDdHaVl5QXpVckFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEwNjY5CWZpbGU6RHVyZV8wLjMuMTg3X2FtZDY0LkFwcEltYWdlCmlGb3krUUZHQTgxTE5wMzk0alVhNHdka1VWSlI3V3l4LzVmR2s3UDFZdnpaN21GQXhESkFIcElzYkpsMk9jRm9qMy9nMUo3ZGVoM1d2Q3hEQ3orcUFBPT0K",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.187/Dure_0.3.187_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRXN4a0NhR1M2MzNxM1lJYWJOWWpudzNTZmpkZEU3OFVQT0xzRisvNEE0RVpKVDZCTFE2RysrZDF2a1E2WTNwTFYzY0J6Sk8rWFpoUHdNK25QWGZYT3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE0MjI5CWZpbGU6RHVyZV8wLjMuMTg4X2FtZDY0LkFwcEltYWdlCmFVOXZxRDJjeDFWNVVCZXZ3aVczQ0l0bWJFeCtJdTJ0cDJLL3d1ejBnZjI4ZUNGbkJZZ2lMOTMvaWhBZ0RGSXJjSGdDcSs3ZEFNQlc5M3crVitaaUF3PT0K",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.188/Dure_0.3.188_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWc2aEZQVFBURDVOY3p5Wnh0VHJpcmhJckUybStWUlJyd0xWZ3RBWkJpMlRZVnJDbWpvV0UyNGJrRy85RHROQUUyWlR1VlhWbFMrMVlya0ZNRUpxRlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEwNjcwCWZpbGU6RHVyZV8wLjMuMTg3X2FtZDY0LmRlYgpTeXVEcFd6ei9lSWNHS0lpbk5XcjZoMG9lTThuaWVUbmdOQU9aLzU1Y3RVU0R5N0tLSUs4cDhLYlFsWnpoQ2E1Z29uK3V0WWZpODJSdmQzN09IZEhDQT09Cg==",
-      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.187/Dure_0.3.187_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSlRFVFlqNThjRWdDSDV3Qm11TGlwTktrUHJpbmpEa2phRDdOOWdZNEdheWlDOGZrQ1dNWDhpVGlkV2c5WHAxQVVuQ3FGeWVuMFVKMWdKQ29ieUpXbEw2bDg5WUYwZ0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE0MjI5CWZpbGU6RHVyZV8wLjMuMTg4X2FtZDY0LmRlYgp0bnBtNGlEc0wyc3J2ZTBsdU0rdDhQMlAyM3VPNHBKUSt5Uzdpby92TVNWNEZ2T0pWRlBlYis2Vms1U2s4QVo5cHlzVTQ3VThCbUxKcUZvVW1EMkdDdz09Cg==",
+      "url": "https://github.com/hebbianai/dure/releases/download/v0.3.188/Dure_0.3.188_amd64.deb"
     }
-  }
+  },
+  "whats_new": [
+    {
+      "version": "0.3.188",
+      "pr": 5755,
+      "area": "elsewhere",
+      "text": "Translate all 84 pending desktop messages"
+    },
+    {
+      "version": "0.3.188",
+      "pr": 5758,
+      "area": "work",
+      "text": "\"No output\" starts over when an agent's command hands its process to another program"
+    },
+    {
+      "version": "0.3.188",
+      "pr": 5753,
+      "area": "settings",
+      "text": "See what a newer Dure brings before you install it"
+    },
+    {
+      "version": "0.3.188",
+      "pr": 5728,
+      "area": "work",
+      "text": "Add readable, versioned scope cards per Run"
+    },
+    {
+      "version": "0.3.187",
+      "pr": 5754,
+      "area": "work",
+      "text": "A parent agent in a terminal without an inbox can now hear when a child on the same backend has spent an hour with no output and very little CPU use"
+    },
+    {
+      "version": "0.3.187",
+      "pr": 5741,
+      "area": "elsewhere",
+      "text": "Add named resource reservations, UTC blackouts, and precedence"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5744,
+      "area": "work",
+      "text": "When a Chat inspection or activity subscription times out, the backend log shows which step was waiting"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5747,
+      "area": "settings",
+      "text": "A newer Dure shows as a filled Update button above Settings"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5746,
+      "area": "work",
+      "text": "A parent agent linked to another backend can now hear when its child has spent an hour with no output and very little CPU use"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5726,
+      "area": "work",
+      "text": "New asks before a task with a private detail goes to the cloud"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5734,
+      "area": "work",
+      "text": "Package versions and a repository's own paths are no private details"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5722,
+      "area": "work",
+      "text": "A restart during the question for a missed answer asks again"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5720,
+      "area": "commandLine",
+      "text": "A repeated start that stayed here finds the first one, and its worktree has the work it was kept for"
+    },
+    {
+      "version": "0.3.186",
+      "pr": 5730,
+      "area": "phone",
+      "text": "Withdraw settled phone alerts on foreground, action, and next alert"
+    },
+    {
+      "version": "0.3.185",
+      "pr": 5735,
+      "area": "work",
+      "text": "A Claude Chat waits while its conversation is open elsewhere, and you can stop it while it waits"
+    },
+    {
+      "version": "0.3.184",
+      "pr": 5727,
+      "area": "elsewhere",
+      "text": "After an update, Dure says what changed since the version you had before"
+    },
+    {
+      "version": "0.3.184",
+      "pr": 5724,
+      "area": "work",
+      "text": "Start a fresh quiet hour after a deliberate wait"
+    },
+    {
+      "version": "0.3.184",
+      "pr": 5691,
+      "area": "elsewhere",
+      "text": "Dure says when Windows blocks Git"
+    },
+    {
+      "version": "0.3.184",
+      "pr": 5723,
+      "area": "commandLine",
+      "text": "Add delivery timelines, --unread-limit, and dure status"
+    },
+    {
+      "version": "0.3.183",
+      "pr": 5703,
+      "area": "work",
+      "text": "Allow reordering pinned agents in Work"
+    },
+    {
+      "version": "0.3.183",
+      "pr": 5718,
+      "area": "work",
+      "text": "Limit a Work invitation to one guest and one private channel"
+    },
+    {
+      "version": "0.3.183",
+      "pr": 5716,
+      "area": "work",
+      "text": "Check the reply and keep a cancelled setup available"
+    },
+    {
+      "version": "0.3.183",
+      "pr": 5713,
+      "area": "settings",
+      "text": "A project allowed on a server stays allowed when it proves another trusted key"
+    },
+    {
+      "version": "0.3.183",
+      "pr": 5717,
+      "area": "work",
+      "text": "A start says when Git can't be run"
+    },
+    {
+      "version": "0.3.182",
+      "pr": 5690,
+      "area": "work",
+      "text": "Signed builds keep team keys and seals in the protected keychain"
+    },
+    {
+      "version": "0.3.182",
+      "pr": 5707,
+      "area": "elsewhere",
+      "text": "Save every error report as JSON"
+    },
+    {
+      "version": "0.3.182",
+      "pr": 5706,
+      "area": "work",
+      "text": "A question that closed unanswered no longer keeps an older conversation waiting"
+    },
+    {
+      "version": "0.3.182",
+      "pr": 5686,
+      "area": "work",
+      "text": "Ask an agent a teammate’s question and review the answer"
+    },
+    {
+      "version": "0.3.181",
+      "pr": 5688,
+      "area": "phone",
+      "text": "Localize unreadable pairing codes and explain how to retry"
+    },
+    {
+      "version": "0.3.181",
+      "pr": 5699,
+      "area": "work",
+      "text": "Tell the parent once when a child goes quiet for an hour"
+    },
+    {
+      "version": "0.3.180",
+      "pr": 5675,
+      "area": "settings",
+      "text": "One check before a settings file is replaced, and a list of every writer"
+    },
+    {
+      "version": "0.3.180",
+      "pr": 5665,
+      "area": "work",
+      "text": "A task with a private detail isn't sent to a cloud without a word"
+    },
+    {
+      "version": "0.3.180",
+      "pr": 5673,
+      "area": "work",
+      "text": "Go straight to unanswered questions under newer messages"
+    },
+    {
+      "version": "0.3.180",
+      "pr": 5669,
+      "area": "phone",
+      "text": "A cloud result says when an address came back with its branch"
+    },
+    {
+      "version": "0.3.179",
+      "pr": 5663,
+      "area": "elsewhere",
+      "text": "Switch releases to the shared app and session-starter executable"
+    },
+    {
+      "version": "0.3.178",
+      "pr": 5666,
+      "area": "work",
+      "text": "Show where runtime inspection was waiting at its deadline"
+    },
+    {
+      "version": "0.3.178",
+      "pr": 5655,
+      "area": "spaces",
+      "text": "A desktop push says first that a private address would become public"
+    },
+    {
+      "version": "0.3.177",
+      "pr": 5662,
+      "area": "phone",
+      "text": "Say when an agent's turn has shown no output for an hour"
+    },
+    {
+      "version": "0.3.176",
+      "pr": 5658,
+      "area": "work",
+      "text": "Show failing backend loops in Work with previewed error report"
+    },
+    {
+      "version": "0.3.175",
+      "pr": 5653,
+      "area": "phone",
+      "text": "A paired phone gets its servers, and Settings shows how far it is"
+    },
+    {
+      "version": "0.3.175",
+      "pr": 5646,
+      "area": "phone",
+      "text": "A phone connects to a Windows computer"
+    },
+    {
+      "version": "0.3.175",
+      "pr": 5652,
+      "area": "work",
+      "text": "Show how long a foreground turn has been quiet"
+    },
+    {
+      "version": "0.3.174",
+      "pr": 5648,
+      "area": "elsewhere",
+      "text": "Prepare shared main executable for Dure and session starter"
+    },
+    {
+      "version": "0.3.173",
+      "pr": 5643,
+      "area": "elsewhere",
+      "text": "A phone's servers over the paired connection, switched off"
+    },
+    {
+      "version": "0.3.173",
+      "pr": 5639,
+      "area": "work",
+      "text": "A warning when a cloud agent's commits show an email address"
+    },
+    {
+      "version": "0.3.172",
+      "pr": 5628,
+      "area": "work",
+      "text": "Chat opens the holder and ends its wake when the conversation moves"
+    },
+    {
+      "version": "0.3.172",
+      "pr": 5632,
+      "area": "phone",
+      "text": "A phone sends its key for servers over the paired connection"
+    },
+    {
+      "version": "0.3.172",
+      "pr": 5637,
+      "area": "commandLine",
+      "text": "A task that Dure keeps here gets its own worktree"
+    },
+    {
+      "version": "0.3.171",
+      "pr": 5618,
+      "area": "phone",
+      "text": "The earlier kind of pairing code is gone from the desktop app"
+    },
+    {
+      "version": "0.3.170",
+      "pr": 5626,
+      "area": "work",
+      "text": "A folder that only lacks newer commits doesn't keep a task here"
+    },
+    {
+      "version": "0.3.169",
+      "pr": 5621,
+      "area": "work",
+      "text": "A Chat wake survives a backend update"
+    },
+    {
+      "version": "0.3.168",
+      "pr": 5620,
+      "area": "phone",
+      "text": "A Windows computer pairs by one-time code through the relay alone"
+    },
+    {
+      "version": "0.3.167",
+      "pr": 5609,
+      "area": "phone",
+      "text": "Folders and paths of a Windows computer"
+    },
+    {
+      "version": "0.3.167",
+      "pr": 5615,
+      "area": "elsewhere",
+      "text": "Pairing a phone opens no port and registers none ahead"
+    },
+    {
+      "version": "0.3.167",
+      "pr": 5613,
+      "area": "phone",
+      "text": "Pairing codes work for one phone and for five minutes"
+    },
+    {
+      "version": "0.3.166",
+      "pr": 5610,
+      "area": "commandLine",
+      "text": "Plain dure stop ends only the session and keeps the Agent"
+    },
+    {
+      "version": "0.3.166",
+      "pr": 5612,
+      "area": "phone",
+      "text": "The app and the backend's phone hub reach each other on Windows"
+    },
+    {
+      "version": "0.3.165",
+      "pr": 5606,
+      "area": "elsewhere",
+      "text": "Files an agent names in its answer are sent from Windows too"
+    },
+    {
+      "version": "0.3.164",
+      "pr": 5601,
+      "area": "commandLine",
+      "text": "The agent integration leaves settings others may change as they are"
+    },
+    {
+      "version": "0.3.163",
+      "pr": 5598,
+      "area": "settings",
+      "text": "Several Claude accounts on Windows"
+    },
+    {
+      "version": "0.3.161",
+      "pr": 5584,
+      "area": "settings",
+      "text": "Several Codex accounts on Windows"
+    },
+    {
+      "version": "0.3.160",
+      "pr": 5594,
+      "area": "phone",
+      "text": "A paired computer sends Work only what changed in its list"
+    },
+    {
+      "version": "0.3.159",
+      "pr": 5589,
+      "area": "elsewhere",
+      "text": "A Codex that npm installed starts everywhere"
+    },
+    {
+      "version": "0.3.159",
+      "pr": 5591,
+      "area": "phone",
+      "text": "A paired computer's rows come without capability names"
+    },
+    {
+      "version": "0.3.158",
+      "pr": 5588,
+      "area": "work",
+      "text": "Deliver --to-client by given/project/plain-word names and suggest cross-backend routes"
+    },
+    {
+      "version": "0.3.156",
+      "pr": 5581,
+      "area": "elsewhere",
+      "text": "A server that refuses the sign-in gets its own sentence and a way on"
+    },
+    {
+      "version": "0.3.155",
+      "pr": 5578,
+      "area": "work",
+      "text": "Show an agent’s apps and reconnect in About"
+    },
+    {
+      "version": "0.3.154",
+      "pr": 5579,
+      "area": "settings",
+      "text": "Reconnecting keeps other backends’ grants on the same server"
+    },
+    {
+      "version": "0.3.154",
+      "pr": 5577,
+      "area": "elsewhere",
+      "text": "Dure on Windows sets up a backend on a Linux server"
+    },
+    {
+      "version": "0.3.154",
+      "pr": 5576,
+      "area": "settings",
+      "text": "Do not steal focus when sign-in confirmation closes"
+    },
+    {
+      "version": "0.3.153",
+      "pr": 5570,
+      "area": "settings",
+      "text": "Retry saving removed rules and disabled projects automatically"
+    },
+    {
+      "version": "0.3.152",
+      "pr": 5569,
+      "area": "work",
+      "text": "Keep watching pull requests when a watch expires"
+    },
+    {
+      "version": "0.3.152",
+      "pr": 5565,
+      "area": "settings",
+      "text": "Let an agent on another computer ask the signed desktop"
+    },
+    {
+      "version": "0.3.151",
+      "pr": 5561,
+      "area": "work",
+      "text": "Keep a password or key for a verified server project"
+    },
+    {
+      "version": "0.3.149",
+      "pr": 5560,
+      "area": "settings",
+      "text": "Let a project use one approved tool without asking again"
+    },
+    {
+      "version": "0.3.147",
+      "pr": 5556,
+      "area": "settings",
+      "text": "Honor Deny for the conversation and preserve unread replies"
+    },
+    {
+      "version": "0.3.146",
+      "pr": 5555,
+      "area": "work",
+      "text": "Keep the possible expiry when reopening a server request"
+    },
+    {
+      "version": "0.3.145",
+      "pr": 5549,
+      "area": "work",
+      "text": "Explain working-limit wait reason and next steps"
+    },
+    {
+      "version": "0.3.144",
+      "pr": 5550,
+      "area": "settings",
+      "text": "Let an agent withdraw its waiting request by ticket"
+    },
+    {
+      "version": "0.3.144",
+      "pr": 5548,
+      "area": "work",
+      "text": "Ignore waiting+background terminals in working count"
+    },
+    {
+      "version": "0.3.143",
+      "pr": 5544,
+      "area": "settings",
+      "text": "Keep write requests visible and explain service refusals"
+    },
+    {
+      "version": "0.3.143",
+      "pr": 5545,
+      "area": "work",
+      "text": "Give a typed value once to a server agent’s command"
+    },
+    {
+      "version": "0.3.143",
+      "pr": 5538,
+      "area": "work",
+      "text": "Start a local fork through the backend's Run"
+    },
+    {
+      "version": "0.3.143",
+      "pr": 5543,
+      "area": "settings",
+      "text": "Keep the ticket when a result lookup is busy"
+    },
+    {
+      "version": "0.3.141",
+      "pr": 5534,
+      "area": "work",
+      "text": "Let people resume long conversations in full and remember either choice"
+    },
+    {
+      "version": "0.3.140",
+      "pr": 5533,
+      "area": "settings",
+      "text": "Approve a service action once in Work"
+    },
+    {
+      "version": "0.3.140",
+      "pr": 5532,
+      "area": "work",
+      "text": "Show where to answer a server agent’s key request"
+    },
+    {
+      "version": "0.3.138",
+      "pr": 5528,
+      "area": "work",
+      "text": "Start a direct message from a running Chat agent"
+    },
+    {
+      "version": "0.3.138",
+      "pr": 5517,
+      "area": "settings",
+      "text": "Show per-model compaction detail in Usage by agent"
+    },
+    {
+      "version": "0.3.136",
+      "pr": 5515,
+      "area": "work",
+      "text": "The Chat list works with react-virtual 3.15 and keeps a reader's place"
+    },
+    {
+      "version": "0.3.135",
+      "pr": 5513,
+      "area": "work",
+      "text": "Show when Chat accepts each message during a long turn"
+    },
+    {
+      "version": "0.3.135",
+      "pr": 5511,
+      "area": "settings",
+      "text": "Offer Sign in only for a login that Claude itself calls signed out"
+    },
+    {
+      "version": "0.3.134",
+      "pr": 5507,
+      "area": "commandLine",
+      "text": "Retry transient orchestration read contention and clarify errors"
+    },
+    {
+      "version": "0.3.132",
+      "pr": 5504,
+      "area": "spaces",
+      "text": "Live input works with the updated native library"
+    },
+    {
+      "version": "0.3.131",
+      "pr": 5489,
+      "area": "work",
+      "text": "Report when a host can queue a start by kind"
+    },
+    {
+      "version": "0.3.131",
+      "pr": 5486,
+      "area": "commandLine",
+      "text": "Start a new agent by kind of work on the selected host"
+    },
+    {
+      "version": "0.3.130",
+      "pr": 5480,
+      "area": "work",
+      "text": "Queue a start by kind on the execution host"
+    },
+    {
+      "version": "0.3.129",
+      "pr": 5474,
+      "area": "work",
+      "text": "Validate a work suggestion against its requested kind and overrides"
+    },
+    {
+      "version": "0.3.128",
+      "pr": 5473,
+      "area": "work",
+      "text": "Suggest and prepare a start by kind on the selected host"
+    },
+    {
+      "version": "0.3.128",
+      "pr": 5477,
+      "area": "work",
+      "text": "Report denied access and missing microphones promptly"
+    },
+    {
+      "version": "0.3.128",
+      "pr": 5472,
+      "area": "commandLine",
+      "text": "A backend that needs a moment after an update no longer reads as not starting at boot"
+    },
+    {
+      "version": "0.3.126",
+      "pr": 5467,
+      "area": "work",
+      "text": "Match work suggestions to current sign-in on the selected host"
+    },
+    {
+      "version": "0.3.125",
+      "pr": 5466,
+      "area": "work",
+      "text": "Project room for the model on each eligible login"
+    },
+    {
+      "version": "0.3.125",
+      "pr": 5460,
+      "area": "work",
+      "text": "An agent in a terminal hears that it has too much to do"
+    },
+    {
+      "version": "0.3.125",
+      "pr": 5464,
+      "area": "work",
+      "text": "Describe supported work suggestions in the host catalog"
+    },
+    {
+      "version": "0.3.124",
+      "pr": 5459,
+      "area": "work",
+      "text": "Keep the work choice with its original start plan"
+    },
+    {
+      "version": "0.3.124",
+      "pr": 5462,
+      "area": "commandLine",
+      "text": "Distinguish missing services from unavailable accounts"
+    },
+    {
+      "version": "0.3.124",
+      "pr": 5454,
+      "area": "work",
+      "text": "Read and edit work choices on the selected host"
+    },
+    {
+      "version": "0.3.124",
+      "pr": 5457,
+      "area": "work",
+      "text": "Retain comparable usage readings for automatic effort"
+    },
+    {
+      "version": "0.3.123",
+      "pr": 5456,
+      "area": "work",
+      "text": "Resolve work suggestions in the host model catalog"
+    },
+    {
+      "version": "0.3.123",
+      "pr": 5451,
+      "area": "work",
+      "text": "One Trust answer covers every Codex login on a computer"
+    },
+    {
+      "version": "0.3.122",
+      "pr": 5453,
+      "area": "work",
+      "text": "Store work choices by level on the execution host"
+    },
+    {
+      "version": "0.3.122",
+      "pr": 5440,
+      "area": "work",
+      "text": "Preview Auto in New and keep the draft while checking accounts"
+    },
+    {
+      "version": "0.3.121",
+      "pr": 5438,
+      "area": "commandLine",
+      "text": "Let dure run prepare or queue Auto on the selected computer"
+    },
+    {
+      "version": "0.3.121",
+      "pr": 5442,
+      "area": "work",
+      "text": "Check turn-end support on the computer choosing Auto"
+    },
+    {
+      "version": "0.3.120",
+      "pr": 5425,
+      "area": "work",
+      "text": "Auto waits for unfinished account checks after a restart"
+    },
+    {
+      "version": "0.3.120",
+      "pr": 5446,
+      "area": "spaces",
+      "text": "Restart entries say whether they cut off the turn"
+    },
+    {
+      "version": "0.3.120",
+      "pr": 5428,
+      "area": "work",
+      "text": "Dure says in Codex's words why Codex Cloud didn't start a task, and offers a login with room"
+    },
+    {
+      "version": "0.3.119",
+      "pr": 5439,
+      "area": "commandLine",
+      "text": "Dure on Windows sets up and reaches a Linux server"
+    },
+    {
+      "version": "0.3.119",
+      "pr": 5441,
+      "area": "work",
+      "text": "A lead hears a worker's result again after its next turn was refused"
+    },
+    {
+      "version": "0.3.118",
+      "pr": 5444,
+      "area": "work",
+      "text": "The notice about too much to do asks for a decision"
+    },
+    {
+      "version": "0.3.117",
+      "pr": 5431,
+      "area": "elsewhere",
+      "text": "One interface instead of Basic and Beta"
+    },
+    {
+      "version": "0.3.117",
+      "pr": 5435,
+      "area": "phone",
+      "text": "The account sheet follows the agent's new session, on the right computer"
+    },
+    {
+      "version": "0.3.117",
+      "pr": 5437,
+      "area": "elsewhere",
+      "text": "Check provider choice on Auto enqueues without an issue"
+    },
+    {
+      "version": "0.3.117",
+      "pr": 5427,
+      "area": "work",
+      "text": "Share the checks and retry rules for Auto preparation"
+    },
+    {
+      "version": "0.3.117",
+      "pr": 5436,
+      "area": "work",
+      "text": "Start errors are masked like Claude's exit lines"
+    },
+    {
+      "version": "0.3.115",
+      "pr": 5419,
+      "area": "commandLine",
+      "text": "A hand-over and an account choice name the backend's real failure"
+    },
+    {
+      "version": "0.3.114",
+      "pr": 5417,
+      "area": "work",
+      "text": "An unreadable start record never keeps an agent from stopping"
+    },
+    {
+      "version": "0.3.114",
+      "pr": 5400,
+      "area": "settings",
+      "text": "Show per-agent own/fork split and prior span in Stats & Usage"
+    },
+    {
+      "version": "0.3.113",
+      "pr": 5386,
+      "area": "work",
+      "text": "Workers' results and questions follow the work when it is handed over"
+    },
+    {
+      "version": "0.3.113",
+      "pr": 5412,
+      "area": "work",
+      "text": "Let idle Antigravity terminals rest and wake before first turn"
+    },
+    {
+      "version": "0.3.112",
+      "pr": 5413,
+      "area": "work",
+      "text": "The helper hears Dure close even when macOS does not wake it"
+    },
+    {
+      "version": "0.3.112",
+      "pr": 5411,
+      "area": "work",
+      "text": "The shared composer starts dictation on mouse press"
+    },
+    {
+      "version": "0.3.112",
+      "pr": 5398,
+      "area": "work",
+      "text": "The first provider suggestion after a pause keeps the model list"
+    },
+    {
+      "version": "0.3.112",
+      "pr": 5399,
+      "area": "elsewhere",
+      "text": "Local Network notice, Settings starter probe, and Update agents filter"
+    },
+    {
+      "version": "0.3.112",
+      "pr": 5395,
+      "area": "phone",
+      "text": "An agent goes on with another provider from the phone"
+    },
+    {
+      "version": "0.3.112",
+      "pr": 5401,
+      "area": "settings",
+      "text": "Distinguish logins and explain local selection in the title-bar account menu"
+    },
+    {
+      "version": "0.3.111",
+      "pr": 5393,
+      "area": "work",
+      "text": "Back off repeated rest refusals, stop ended-chat loops, and trim retained rows"
+    },
+    {
+      "version": "0.3.110",
+      "pr": 5390,
+      "area": "work",
+      "text": "Notify managing agent once when messages wait for two hours"
+    },
+    {
+      "version": "0.3.110",
+      "pr": 5385,
+      "area": "work",
+      "text": "A terminal agent goes on with another provider from its menu"
+    },
+    {
+      "version": "0.3.110",
+      "pr": 5380,
+      "area": "elsewhere",
+      "text": "A Codex Cloud turn that has started can be stopped"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5387,
+      "area": "work",
+      "text": "Count a resumed terminal waiting for input after an update"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5389,
+      "area": "settings",
+      "text": "A server is unreached when time runs out before any connection stood"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5381,
+      "area": "work",
+      "text": "The app follows a terminal agent to the provider it went on with"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5358,
+      "area": "elsewhere",
+      "text": "Start local backend through launchd session starter"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5383,
+      "area": "work",
+      "text": "A new Claude agent that asks a question first is not reported as signed out"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5382,
+      "area": "spaces",
+      "text": "The + menu of a Space no longer starts agents"
+    },
+    {
+      "version": "0.3.109",
+      "pr": 5375,
+      "area": "work",
+      "text": "An agent at work goes on with another provider when its turn ends"
+    },
+    {
+      "version": "0.3.108",
+      "pr": 5372,
+      "area": "settings",
+      "text": "Keep an account for some projects"
+    },
+    {
+      "version": "0.3.108",
+      "pr": 5373,
+      "area": "work",
+      "text": "What was done before goes with the next message when the new provider refused it"
+    },
+    {
+      "version": "0.3.107",
+      "pr": 5355,
+      "area": "work",
+      "text": "Resume brings an agent back after a move to another provider that could not finish"
+    },
+    {
+      "version": "0.3.106",
+      "pr": 5369,
+      "area": "work",
+      "text": "Removing a finished cloud agent no longer wakes its lead"
+    },
+    {
+      "version": "0.3.106",
+      "pr": 5370,
+      "area": "work",
+      "text": "Look for issues without a worker again after a backend update"
+    },
+    {
+      "version": "0.3.106",
+      "pr": 5364,
+      "area": "elsewhere",
+      "text": "Refuse exact resume when account profile cannot be prepared"
+    },
+    {
+      "version": "0.3.106",
+      "pr": 5366,
+      "area": "work",
+      "text": "A long Chat turn goes on after a move to another provider"
+    },
+    {
+      "version": "0.3.106",
+      "pr": 5363,
+      "area": "commandLine",
+      "text": "The suggested release command names the repository and backend it is about"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5361,
+      "area": "work",
+      "text": "Search tells apart two agents of one name that the app no longer lists"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5362,
+      "area": "work",
+      "text": "A task being queued can't be started a second time from a reopened New"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5352,
+      "area": "phone",
+      "text": "Allow confirmed outside-project account switch from allowed phone"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5351,
+      "area": "work",
+      "text": "A Codex terminal at its usage limit goes on with Claude Code by itself"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5354,
+      "area": "work",
+      "text": "A terminal agent resumed from Work says why its server's tools could not be downloaded"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5317,
+      "area": "phone",
+      "text": "Surface unfinished agents in Phone Work and conversations (Slice 3)"
+    },
+    {
+      "version": "0.3.105",
+      "pr": 5353,
+      "area": "elsewhere",
+      "text": "The installer's smoke no longer passes or fails by luck"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 4372,
+      "area": "settings",
+      "text": "A Host's tools are downloaded when it first needs them"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5349,
+      "area": "elsewhere",
+      "text": "The folder of a further account is prepared on Windows as on macOS and Linux"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5330,
+      "area": "elsewhere",
+      "text": "Start sessions through launchd session starter"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5318,
+      "area": "phone",
+      "text": "Per-project allowed accounts in phone account switch and New"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5331,
+      "area": "work",
+      "text": "At both limits, an agent goes on where the first one resets"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5334,
+      "area": "elsewhere",
+      "text": "Both ends of a local connection compare whether they are in a sandbox"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5340,
+      "area": "phone",
+      "text": "One-tap replies under the agent's latest message"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5342,
+      "area": "work",
+      "text": "New choices take no press for half a second"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5343,
+      "area": "elsewhere",
+      "text": "A folder can be linked to a second place without administrator rights"
+    },
+    {
+      "version": "0.3.104",
+      "pr": 5338,
+      "area": "work",
+      "text": "Work says when nobody works on an issue a lead has claimed"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5332,
+      "area": "phone",
+      "text": "Reply to an agent from the alert with its finished answer"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5312,
+      "area": "work",
+      "text": "Retry refused steers with backoff and recover abandoned queued starts"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5328,
+      "area": "work",
+      "text": "A Codex Chat at its limit goes on with Claude Code by itself"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5339,
+      "area": "elsewhere",
+      "text": "Codex knows how to read an attached file its sandbox can't"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5326,
+      "area": "settings",
+      "text": "Explain the single sign-in on Windows"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5309,
+      "area": "work",
+      "text": "Queue agent starts automatically when memory is short"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5248,
+      "area": "work",
+      "text": "Buttons for an agent's question with a short list of choices"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5325,
+      "area": "work",
+      "text": "Preserve configured instructions in terminal threads"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5282,
+      "area": "work",
+      "text": "Go on with another provider from the menu, without a limit"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5321,
+      "area": "work",
+      "text": "A waiting start keeps its issue in every case"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5311,
+      "area": "elsewhere",
+      "text": "The app writes its files closed from the start"
+    },
+    {
+      "version": "0.3.103",
+      "pr": 5232,
+      "area": "work",
+      "text": "Schedules paused by a removal can be turned on again after the next setup"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5313,
+      "area": "work",
+      "text": "Localize password replies and canceled turns on desktop and phone"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5301,
+      "area": "elsewhere",
+      "text": "The backend takes a new pipe name at every start"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5290,
+      "area": "commandLine",
+      "text": "One read says how far each claimed issue is"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5275,
+      "area": "elsewhere",
+      "text": "Per-project allowed accounts UI, main-window writes, and manual-move confirmations"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5307,
+      "area": "spaces",
+      "text": "Match Windows projects across path spellings"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5235,
+      "area": "work",
+      "text": "Skip occupied account folders during automatic selection and surface blocked accounts"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5289,
+      "area": "elsewhere",
+      "text": "Bundle signed session starter and verify it in releases"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5294,
+      "area": "work",
+      "text": "OpenCode and Kilo Code say when a plan is used up"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5293,
+      "area": "elsewhere",
+      "text": "The notices about Oh My Pi go through the launcher's own print"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5250,
+      "area": "work",
+      "text": "Surface unfinished agents in Desktop Work (Slice 2)"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5299,
+      "area": "work",
+      "text": "Request the microphone on press and keep the first buffer"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5278,
+      "area": "elsewhere",
+      "text": "A refused project folder names the account that counts"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5251,
+      "area": "phone",
+      "text": "Show waiting starts in phone Work list"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5284,
+      "area": "settings",
+      "text": "Remove the personal workspace switch and always count this computer's agents"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5276,
+      "area": "settings",
+      "text": "Return partial worktree scans before the workflow deadline"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5292,
+      "area": "work",
+      "text": "Leave out background noise when stopping after a pause"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5274,
+      "area": "settings",
+      "text": "Connect read-only MCP services by HTTPS address"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5245,
+      "area": "work",
+      "text": "A question with a short list of choices carries them as suggested replies"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5263,
+      "area": "elsewhere",
+      "text": "Dure closes its own folder to other accounts at its start"
+    },
+    {
+      "version": "0.3.101",
+      "pr": 5281,
+      "area": "work",
+      "text": "The microphone helper serves the app alone"
+    },
+    {
+      "version": "0.3.100",
+      "pr": 5240,
+      "area": "work",
+      "text": "Retry refused steers on a new process and batch piled-up queued messages"
+    },
+    {
+      "version": "0.3.100",
+      "pr": 5262,
+      "area": "work",
+      "text": "Name the next login when the first one cannot take the agent"
+    },
+    {
+      "version": "0.3.100",
+      "pr": 5244,
+      "area": "work",
+      "text": "Cline and Oh My Pi ask before they run a command"
+    },
+    {
+      "version": "0.3.100",
+      "pr": 5260,
+      "area": "work",
+      "text": "A moved Chat has its handover before the move is final"
+    },
+    {
+      "version": "0.3.100",
+      "pr": 5273,
+      "area": "elsewhere",
+      "text": "The app doesn't keep a socket as its standard streams"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5241,
+      "area": "elsewhere",
+      "text": "A project stays usable beside the accounts of an agent's sandbox"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5169,
+      "area": "settings",
+      "text": "Codebuff can't be started any more, what people have of it stays"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5226,
+      "area": "elsewhere",
+      "text": "Codex runs in a terminal and in Chat"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5242,
+      "area": "work",
+      "text": "A Codex Chat goes on with Claude Code by its person's press"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5249,
+      "area": "settings",
+      "text": "Show each agent’s usage across logins by model and fork"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5236,
+      "area": "commandLine",
+      "text": "An agent holds one claim per issue"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5239,
+      "area": "work",
+      "text": "Recover missed Claude turn boundaries and guard fallback receipts"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5136,
+      "area": "settings",
+      "text": "Per-project allowed account sets (backend + CLI, Part 1)"
+    },
+    {
+      "version": "0.3.99",
+      "pr": 5247,
+      "area": "work",
+      "text": "Copy the agent ID from the row and conversation title"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5230,
+      "area": "work",
+      "text": "Show remote backend effective approval mode and origin in Work New and CLI receipts"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5193,
+      "area": "work",
+      "text": "The person answers for a reader that stays silent"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5220,
+      "area": "commandLine",
+      "text": "Show lost Codex Cloud contact calmly in dure read and transcript"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5223,
+      "area": "settings",
+      "text": "Usage says what an agent used itself and what its forks used"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5210,
+      "area": "work",
+      "text": "Desktop waiting line, detail recovery, and working-agents limit"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5231,
+      "area": "commandLine",
+      "text": "Explain macOS 27 per-app control denials and open Automation prompts in dure computer"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5233,
+      "area": "commandLine",
+      "text": "Flag long chat waits even before a turn ends"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5207,
+      "area": "work",
+      "text": "A Codex terminal goes on with Claude Code by its person's press"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5189,
+      "area": "work",
+      "text": "Say when a program runs commands without asking, and offer only permission modes it has"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5229,
+      "area": "settings",
+      "text": "Match macOS 27 Accessibility permission naming and scope"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5225,
+      "area": "work",
+      "text": "Preserve last-used model across transitions and fence late answers by request time"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4938,
+      "area": "work",
+      "text": "Detect unfinished agents and enrich child notices (Slice 1)"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5214,
+      "area": "work",
+      "text": "Offer interactive Gemini CLI 0.74.1+ extension install"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5217,
+      "area": "commandLine",
+      "text": "Show when the same chat input waits through a finished turn"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5221,
+      "area": "elsewhere",
+      "text": "An account switch and other steps know an agent's folder in either spelling"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5216,
+      "area": "work",
+      "text": "A long queue leaves the conversation and the input in view"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5124,
+      "area": "settings",
+      "text": "Add manual per-project old conversation removal in Settings"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5181,
+      "area": "work",
+      "text": "A resume never opens another conversation in Cline or OpenCode, and Goose waits for the first message"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5196,
+      "area": "work",
+      "text": "The agent is given no deleted message from any place that keeps one"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5194,
+      "area": "phone",
+      "text": "An agent's row menu shows its pull request and opens it"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5205,
+      "area": "work",
+      "text": "Show and answer approvals for unlisted headless chat agents and accept Windows worktree paths"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5172,
+      "area": "elsewhere",
+      "text": "Report Qwen Code and Pi activity in Work"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5188,
+      "area": "work",
+      "text": "Continue ended backendless SSH agents and deliver waiting drafts"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5164,
+      "area": "work",
+      "text": "A move to another provider asks about the folder before anything stops"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5197,
+      "area": "work",
+      "text": "Cline, Continue and Command Code show at once that they are finished"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5187,
+      "area": "commandLine",
+      "text": "One command writes a worker's brief, another makes the labels"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5185,
+      "area": "work",
+      "text": "Suppress room-noise triggers and Whisper silence hallucinations"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5191,
+      "area": "work",
+      "text": "Retire untouched branches and checkout leases after cleanup"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4967,
+      "area": "work",
+      "text": "Queue starts until computer and login have room"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5180,
+      "area": "work",
+      "text": "Offer a faster speech model on CPU computers"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5182,
+      "area": "work",
+      "text": "Show small image thumbnails for draft attachments"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5167,
+      "area": "work",
+      "text": "Stop writing unregistered Gemini extension from 0.74.1 and never block Gemini launch"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5175,
+      "area": "work",
+      "text": "Mention multi-select (--many / many: yes) in direct-message instructions and guide"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5183,
+      "area": "work",
+      "text": "Restyle WaitBar on neutral surface and allow choosing any account on limit cards"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5087,
+      "area": "work",
+      "text": "Close limit menu with bare Escape after reset"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5170,
+      "area": "commandLine",
+      "text": "Make dure available in new Windows terminals"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5168,
+      "area": "work",
+      "text": "A card in the corner no longer covers the end of the conversation"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5159,
+      "area": "elsewhere",
+      "text": "Passwords for an agent's command aren't offered before one can get them"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5143,
+      "area": "work",
+      "text": "A deleted message reads as deleted in the phone's chat"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5096,
+      "area": "elsewhere",
+      "text": "A person may use a project folder that other accounts can change"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5104,
+      "area": "phone",
+      "text": "Switch pull request following from the phone's row menu"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5150,
+      "area": "work",
+      "text": "Settings and Work show who reads a pull request before it is merged"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5155,
+      "area": "commandLine",
+      "text": "The help of one dure runs action, and commands that say what is wrong with a line"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5129,
+      "area": "work",
+      "text": "The Chat says in a message's place that its sender deleted it"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5101,
+      "area": "phone",
+      "text": "Show why an agent's turn failed in Work and agent screens"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5116,
+      "area": "work",
+      "text": "Terminal agents go on with Codex by themselves at a limit"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4796,
+      "area": "commandLine",
+      "text": "Resume a Claude conversation in its subfolder"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5147,
+      "area": "work",
+      "text": "A message from Work reaches an agent on a server without a backend"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5141,
+      "area": "work",
+      "text": "The shell of an Antigravity, OpenCode or Pi Chat names its agent"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5115,
+      "area": "commandLine",
+      "text": "Mark superseded run records, drop repeated --when-idle advice, and retry busy switch admission"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4839,
+      "area": "phone",
+      "text": "An agent's Chat on the phone says how full its context is"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5095,
+      "area": "work",
+      "text": "A notice of a cut turn that cannot go on without a deleted message is withdrawn"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5138,
+      "area": "work",
+      "text": "A Chat's agent runs no hook of the terminal Dure was started from"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5094,
+      "area": "work",
+      "text": "A question or approval of an agent on a server is answered from Work"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5010,
+      "area": "commandLine",
+      "text": "A `dure runs` command that can't be read says what is wrong, not its whole help; the recover page keeps what the help doesn't say"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5112,
+      "area": "work",
+      "text": "A project can name the agent that reads finished pull requests"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4956,
+      "area": "settings",
+      "text": "Add per-project opt-in automatic removal of finished worktrees"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5063,
+      "area": "work",
+      "text": "Show heavy-turn waiting line in desktop/phone Work and add Settings limit"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5103,
+      "area": "commandLine",
+      "text": "Dure accounts list says which agents run, when they last worked and on which model"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5017,
+      "area": "work",
+      "text": "Say when the word to go on didn't reach a restarted agent"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5091,
+      "area": "elsewhere",
+      "text": "A setup command runs before the agent"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5084,
+      "area": "settings",
+      "text": "An Antigravity error with no reason is looked up at once"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5038,
+      "area": "commandLine",
+      "text": "A resumed conversation can start with a name in any language"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5099,
+      "area": "work",
+      "text": "Send again under every message whose delivery is unconfirmed, on desktop and phone"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5111,
+      "area": "phone",
+      "text": "Only count foreground Chat views as seen for answer alerts"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5108,
+      "area": "elsewhere",
+      "text": "Reconnect desktop notifications and keyring on demand after D-Bus loss"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5109,
+      "area": "work",
+      "text": "An agent in Chat hears about the pull request of the branch it claimed"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5098,
+      "area": "work",
+      "text": "Start and finish dictation from the keyboard"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5114,
+      "area": "elsewhere",
+      "text": "Track opened windows by role in Rust with atomic secondary open-or-reveal"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5118,
+      "area": "work",
+      "text": "Agents start with their message and continue the chosen conversation on Auggie 1.x"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4993,
+      "area": "commandLine",
+      "text": "`dure notify` says where a message for an agent goes and when not to send again; the person page keeps what the helps don't say"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 4845,
+      "area": "work",
+      "text": "Reuse recent sign-in evidence in Auto suggestions"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5092,
+      "area": "work",
+      "text": "A message joins the turn an Antigravity Chat runs"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5048,
+      "area": "spaces",
+      "text": "Spaces lists panes only, and agents without one live in Work"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5035,
+      "area": "phone",
+      "text": "The hub holds a phone's message during a handover, and the phone can start one"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5061,
+      "area": "elsewhere",
+      "text": "Drop JS window creation capability and move QA openers to debug-only Rust"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5093,
+      "area": "work",
+      "text": "A clear pause marks the end of a spoken phrase"
+    },
+    {
+      "version": "0.3.98",
+      "pr": 5037,
+      "area": "work",
+      "text": "Dure also follows pull requests of a branch an agent claimed"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4960,
+      "area": "settings",
+      "text": "Measure agent conversations in Settings and dure storage"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4856,
+      "area": "work",
+      "text": "Match recovery groups by provider account identity and expose groups on SSH Hosts"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5085,
+      "area": "elsewhere",
+      "text": "A click on a notification opens what it is about"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4945,
+      "area": "work",
+      "text": "Deliver edited and retracted messages to agents and show retraction status in Work"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5073,
+      "area": "work",
+      "text": "Going on after a limit closes the menu Antigravity opened there"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5082,
+      "area": "spaces",
+      "text": "A pane window left maximized opens maximized again on macOS"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4998,
+      "area": "commandLine",
+      "text": "A command that gets --host or --backend for the wrong name of a server says which it takes; the servers page keeps what the commands don't say"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5006,
+      "area": "work",
+      "text": "Ask another agent for its yes on a pull request"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5078,
+      "area": "elsewhere",
+      "text": "The command line gets past a private file it left with two names"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5081,
+      "area": "work",
+      "text": "New offers to set up a server's Dure backend"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5075,
+      "area": "elsewhere",
+      "text": "A workflow's command step and a project's environment commands run in Git for Windows' bash"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5074,
+      "area": "settings",
+      "text": "Connect a read-only issue tracker for selected projects"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5079,
+      "area": "work",
+      "text": "A waiting notice's cut turn is read where it stands, not from the newest rows"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5080,
+      "area": "phone",
+      "text": "A phone gateway that ends while it is looked at no longer counts as unchecked"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4981,
+      "area": "commandLine",
+      "text": "`dure client pane` says what to use instead; the panes page keeps what the commands don't say"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5028,
+      "area": "work",
+      "text": "Prune removes what an automation left behind, and nothing in use"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5056,
+      "area": "work",
+      "text": "A Claude agent in a terminal goes on in a Codex terminal"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4933,
+      "area": "phone",
+      "text": "The phone hub's files and connections work on Windows"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5069,
+      "area": "commandLine",
+      "text": "Honor the next local time for notify --by across clock changes"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4971,
+      "area": "commandLine",
+      "text": "`dure schedule` names what is wrong with a command; the schedules page keeps what the command doesn't say"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5047,
+      "area": "elsewhere",
+      "text": "A message Dure types after the start reaches Qwen and Pi"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5054,
+      "area": "settings",
+      "text": "Three notification switches instead of five"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5025,
+      "area": "phone",
+      "text": "Search earlier agent messages from Work list"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5062,
+      "area": "work",
+      "text": "Choose the local speech-to-text model in Settings"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5059,
+      "area": "settings",
+      "text": "Honor first-wins login and port precedence and reject leading-@ host"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5066,
+      "area": "work",
+      "text": "The account recovery notice says who goes on by itself and who needs you"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5007,
+      "area": "work",
+      "text": "Play MP4 attachments in Files and offer the system player"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5067,
+      "area": "work",
+      "text": "The notice of a cut turn that waits leaves out a message its sender deleted"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5065,
+      "area": "settings",
+      "text": "Keep each backend removal phase tied to its SSH server"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5057,
+      "area": "spaces",
+      "text": "Show file additions before the first commit"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4992,
+      "area": "work",
+      "text": "A Claude Chat confirms model and effort picks in place and offers them during a turn"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4962,
+      "area": "settings",
+      "text": "Warn lead agents at 80% login usage when automatic recovery will not move children"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5046,
+      "area": "spaces",
+      "text": "Pass exact status paths to the file diff"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4958,
+      "area": "settings",
+      "text": "Connect mail once and choose which projects can read it"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5014,
+      "area": "settings",
+      "text": "A host with Auto reaches its backend with a default key, not only the agent"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5031,
+      "area": "work",
+      "text": "List remote child Runs under their lead in Work"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4987,
+      "area": "commandLine",
+      "text": "`dure send --to` and a wrong `dure wait` say what to do; the send page keeps what the help doesn't say"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5040,
+      "area": "phone",
+      "text": "Localize Agent Chat provider-move notices"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5020,
+      "area": "elsewhere",
+      "text": "Programs installed while Dure runs are found, and its terminals find dure"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4973,
+      "area": "work",
+      "text": "Show speech at the cursor in Work and Chat"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4927,
+      "area": "phone",
+      "text": "Offer the model to an agent that waits for its limit's reset"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4906,
+      "area": "commandLine",
+      "text": "Add dure turn for heavy commands"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5036,
+      "area": "work",
+      "text": "A switched agent learns what still runs from before"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5041,
+      "area": "spaces",
+      "text": "File names in Review changes can be read whole in a narrow panel"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5032,
+      "area": "commandLine",
+      "text": "Dure notify waits for late receipts and prints the saved message number"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5027,
+      "area": "settings",
+      "text": "Eight controls fewer, and the statistics say what is left out"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4972,
+      "area": "work",
+      "text": "An account switch waiting on a Chat stops its menus from promising the next turn"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5002,
+      "area": "commandLine",
+      "text": "Reports of workers that an agent starts stay out of the person's messages"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4425,
+      "area": "commandLine",
+      "text": "Drop the parent-flag check brought back"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4996,
+      "area": "work",
+      "text": "A message deleted while a turn holds it does not wait again"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5015,
+      "area": "spaces",
+      "text": "The last answer, the newest copy and \"earlier messages\" of a past conversation are right"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5019,
+      "area": "work",
+      "text": "Start a never-started agent, review its changes and see an unreachable server in Work"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4909,
+      "area": "work",
+      "text": "Hand off one part of a task in a single Run"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 5018,
+      "area": "phone",
+      "text": "A question can't go out as quiet progress, and a late read mark no longer alerts the phone"
+    },
+    {
+      "version": "0.3.96",
+      "pr": 4813,
+      "area": "work",
+      "text": "A Chat agent at its limit goes on with Codex by itself"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4949,
+      "area": "phone",
+      "text": "Ask whether to bring a cloud agent's changes here"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4986,
+      "area": "commandLine",
+      "text": "Show how to finish first setup in a remote terminal"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4994,
+      "area": "commandLine",
+      "text": "Remote terminal launches warn when the agent has no inbox"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4954,
+      "area": "settings",
+      "text": "Check private project access before reading a mail thread"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4895,
+      "area": "work",
+      "text": "An agent that waits for its limit to reset is offered the other model too"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4911,
+      "area": "elsewhere",
+      "text": "Agents that npm installs start in Dure"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4955,
+      "area": "commandLine",
+      "text": "Dure send --to-client waits for room with --wait-for-room"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4984,
+      "area": "work",
+      "text": "Confirm a server directly on the folder trust card"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4969,
+      "area": "commandLine",
+      "text": "`dure run` names the option that is wrong; the run and children pages keep what the commands don't say"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4936,
+      "area": "commandLine",
+      "text": "Clean up owned child process groups on signal and avoid redundant backend spawns"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4988,
+      "area": "spaces",
+      "text": "Removing a worktree keeps commits without a branch and edits Git has set aside"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4918,
+      "area": "phone",
+      "text": "Allow once and Deny on the alert about an agent in a Chat"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4968,
+      "area": "work",
+      "text": "A server's complete answer counts when SSH breaks right after it"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4957,
+      "area": "elsewhere",
+      "text": "Listing conversations and counting usage no longer reads whole files into memory"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4930,
+      "area": "work",
+      "text": "A deleted message leaves the agent's queue"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4896,
+      "area": "elsewhere",
+      "text": "Rust opens secondary windows by role, and non-main windows lose window creation"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4910,
+      "area": "phone",
+      "text": "A task from the phone uses the cloud when its project does"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4952,
+      "area": "work",
+      "text": "Keep macOS panel open through microphone permission prompt"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4961,
+      "area": "phone",
+      "text": "Add whole-message Copy action beside Reply in Phone Work"
+    },
+    {
+      "version": "0.3.95",
+      "pr": 4919,
+      "area": "commandLine",
+      "text": "A one-page guide for agents, with the fine print behind `dure skills get dure <topic>`"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4948,
+      "area": "work",
+      "text": "An account choice with nothing added stays the account itself"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4950,
+      "area": "work",
+      "text": "Give stopped recordings their own failure message"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4947,
+      "area": "work",
+      "text": "Read speech during recording and settle phrases at pauses"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4948,
+      "area": "elsewhere",
+      "text": "Disclose occupied target account folders and offer safe recovery"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4942,
+      "area": "commandLine",
+      "text": "Waits for agents and messages say what really happened; no early \"child finished\""
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4939,
+      "area": "settings",
+      "text": "A usage refresh says \"checked\" only when accounts were read"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4841,
+      "area": "work",
+      "text": "New asks once whether a repository may use the cloud when this computer is busy"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4874,
+      "area": "phone",
+      "text": "Reply to a specific message in Work conversations"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4877,
+      "area": "work",
+      "text": "Survive non-fatal audio glitches and log fault diagnostics"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4876,
+      "area": "commandLine",
+      "text": "An agent that follows its pull request hears about reviews"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4809,
+      "area": "settings",
+      "text": "Disclose occupied target folders and offer safe recovery"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4827,
+      "area": "settings",
+      "text": "Keep worktrees with non-regenerable ignored files until opted in"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4924,
+      "area": "spaces",
+      "text": "Omit duplicate popout title strip on Windows and Linux"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4925,
+      "area": "work",
+      "text": "A terminal agent's chat shows what was written after a cancelled turn"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4902,
+      "area": "work",
+      "text": "A refused start says what to do instead of a code"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4931,
+      "area": "settings",
+      "text": "Drop expired Codex session limits from the desktop meter"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4928,
+      "area": "work",
+      "text": "Schedules after the first 128 run too"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4808,
+      "area": "phone",
+      "text": "Alert on answers to person-typed turns via Host authorship"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 1925,
+      "area": "work",
+      "text": "Start an admission and a handover's test steps on the heap"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4889,
+      "area": "work",
+      "text": "Say that delivery is not confirmed, not that the turn failed"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4875,
+      "area": "work",
+      "text": "Of a message the person deleted, the Work list says only whether it is still on its way"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4901,
+      "area": "work",
+      "text": "Keep an unsent first-message draft when an agent writes first"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4886,
+      "area": "work",
+      "text": "Keep unread reminders when Open beside has no room"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4888,
+      "area": "work",
+      "text": "Find waiting child agents by name in search"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4882,
+      "area": "elsewhere",
+      "text": "A second start brings the open window to the front"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4900,
+      "area": "work",
+      "text": "An Antigravity Chat has Dure's tools"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4870,
+      "area": "settings",
+      "text": "Bundle 3-day sign-in expiry notice and factor expiry into auto choices"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4842,
+      "area": "work",
+      "text": "The model picked inside a terminal is kept on relaunch and on the move to Chat"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4820,
+      "area": "work",
+      "text": "A repository can use the cloud when possible by itself"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4893,
+      "area": "commandLine",
+      "text": "A wrong option is refused with its reason instead of being ignored"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4880,
+      "area": "work",
+      "text": "Show the messages that wait for an agent, and keep their order"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4871,
+      "area": "elsewhere",
+      "text": "The app's private files get an access list of their own"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4861,
+      "area": "phone",
+      "text": "The phone says when an agent wasn't told to go on after its change of model"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4851,
+      "area": "elsewhere",
+      "text": "Uninstalling leaves nothing of Dure running or behind"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4822,
+      "area": "work",
+      "text": "A restart names the processes it stops, and stops only those"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4852,
+      "area": "elsewhere",
+      "text": "Say plainly what a computer with Windows doesn't have yet"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4832,
+      "area": "work",
+      "text": "Follow an agent's pull request from its menu, and see failed checks in the Team tab"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4818,
+      "area": "settings",
+      "text": "Show when a Claude sign-in ends and offer Sign in again while it works"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4829,
+      "area": "phone",
+      "text": "The card says what a change of model waits for, and who tells the agent to go on"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4821,
+      "area": "elsewhere",
+      "text": "The app works with Dure's backend and Work"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4810,
+      "area": "work",
+      "text": "The Work list says what is known of a first message its agent's Host held"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4826,
+      "area": "work",
+      "text": "A paused schedule says why Dure paused it, and a run what blocked it"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4785,
+      "area": "work",
+      "text": "Start fresh with a handover, and compact from the command line"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4778,
+      "area": "phone",
+      "text": "Propagate renamed SSH server display names to paired phones"
+    },
+    {
+      "version": "0.3.94",
+      "pr": 4834,
+      "area": "work",
+      "text": "Dure follows an Antigravity agent into the conversation opened in its terminal"
+    },
+    {
+      "version": "0.3.93",
+      "pr": 4831,
+      "area": "work",
+      "text": "An Antigravity agent moves to Chat before its first turn too"
+    },
+    {
+      "version": "0.3.93",
+      "pr": 4781,
+      "area": "work",
+      "text": "Keep a parent's own stop of a resting child quiet in every notify mode"
+    },
+    {
+      "version": "0.3.93",
+      "pr": 4765,
+      "area": "work",
+      "text": "Dure send, hmux and delegated work say later what became of a held first message"
+    },
+    {
+      "version": "0.3.93",
+      "pr": 4819,
+      "area": "work",
+      "text": "A Codex terminal cut off by a passing fault goes on by itself"
+    },
+    {
+      "version": "0.3.93",
+      "pr": 4823,
+      "area": "phone",
+      "text": "A usage limit's alert comes in the phone's language"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4816,
+      "area": "work",
+      "text": "A Claude message whose reply was lost is unconfirmed, not refused"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4792,
+      "area": "settings",
+      "text": "Finish an Antigravity login's first setup from the accounts list"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4803,
+      "area": "elsewhere",
+      "text": "The backend and the dure command run on Windows"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4780,
+      "area": "work",
+      "text": "The card says what a change of model waits for, and Dure then tells the agent to go on"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4825,
+      "area": "work",
+      "text": "An Antigravity Chat shows the turns that ran in a terminal"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4798,
+      "area": "spaces",
+      "text": "An ended terminal says so after a restart, and shows its last lines when it was scrolled up"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4758,
+      "area": "work",
+      "text": "A Chat cut off by a passing fault goes on by itself"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4805,
+      "area": "work",
+      "text": "A task that the cloud refuses goes on here from New too"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4702,
+      "area": "work",
+      "text": "Choose, keep and forget a project's passwords and keys"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4799,
+      "area": "work",
+      "text": "The quiet buttons are readable in dark mode"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4779,
+      "area": "commandLine",
+      "text": "A task that the cloud refused goes on on this computer"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4800,
+      "area": "spaces",
+      "text": "Reach every stored row of lines with wide characters"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4786,
+      "area": "work",
+      "text": "Both answers arrive when a message reaches Claude mid-turn"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4795,
+      "area": "elsewhere",
+      "text": "The Windows check lints Hmux with the pinned Rust"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4794,
+      "area": "work",
+      "text": "Require a launch login check before considering a service for Auto"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4735,
+      "area": "settings",
+      "text": "Show signed-out time and last observed fact across desktop, phone, and CLI"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4738,
+      "area": "work",
+      "text": "A moved agent is told which background scripts still run"
+    },
+    {
+      "version": "0.3.92",
+      "pr": 4763,
+      "area": "phone",
+      "text": "Say when a terminal agent stands at its usage limit"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 3530,
+      "area": "work",
+      "text": "An account change keeps its two large steps off the stack"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4777,
+      "area": "work",
+      "text": "Keep Grok out of Auto until the launch login can be verified"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4789,
+      "area": "work",
+      "text": "Wire Chat turnFailure and use Turn failed in Next Up and details"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4767,
+      "area": "work",
+      "text": "Local Claude's user_message_accepted settles unconfirmed steers"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 3530,
+      "area": "work",
+      "text": "Switching an account no longer overflows a thread's stack"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4771,
+      "area": "work",
+      "text": "Work shows what a Claude agent answers in Chat"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4761,
+      "area": "work",
+      "text": "Pause active goals on switch to terminal and allow closing existing goals"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4756,
+      "area": "work",
+      "text": "An Antigravity Chat stopped at its quota waits for the reset and goes on"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4759,
+      "area": "phone",
+      "text": "Carry atLimit on catalog rows and show usage-limit stops in attention tone"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4776,
+      "area": "work",
+      "text": "The limit card names the backend's reset time, as the phone does"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4744,
+      "area": "elsewhere",
+      "text": "Chat's provider programs work on Windows"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4755,
+      "area": "work",
+      "text": "Negotiate optional provider selection on desktop hosts"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4773,
+      "area": "work",
+      "text": "The app's number and the team side panel count an unconfirmed message"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4720,
+      "area": "work",
+      "text": "A Work row says why its agent's turn failed"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4762,
+      "area": "work",
+      "text": "Dure notices that a missing Codex Cloud step is done and sends the waiting message"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4732,
+      "area": "work",
+      "text": "Dure says before a start that an Antigravity login's first setup is still open"
+    },
+    {
+      "version": "0.3.91",
+      "pr": 4746,
+      "area": "phone",
+      "text": "An agent at the limit of a group of models goes on with one that has room"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4753,
+      "area": "elsewhere",
+      "text": "An uninstall after an update leaves nothing of an earlier version"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4714,
+      "area": "work",
+      "text": "A lead in a terminal is woken for a child's question until it is answered"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4729,
+      "area": "work",
+      "text": "Ask before copying a sign-in that renews itself to a server"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4739,
+      "area": "phone",
+      "text": "Go on now and Leave it stopped on the phone"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4726,
+      "area": "work",
+      "text": "The list says when delivery of a message could not be confirmed"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4754,
+      "area": "work",
+      "text": "Keep the box's GTK window size request in sync on Linux"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4741,
+      "area": "commandLine",
+      "text": "Read and select app SSH server display names"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4752,
+      "area": "elsewhere",
+      "text": "The folder search asks no server while a person types"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4742,
+      "area": "work",
+      "text": "New offers the cloud if possible and says where Dure started the agent"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4733,
+      "area": "work",
+      "text": "Suggest a provider without planning a start"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4737,
+      "area": "phone",
+      "text": "An agent cut off by a passing fault says when it goes on"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4710,
+      "area": "commandLine",
+      "text": "An agent can be told when the checks of its pull request fail"
+    },
+    {
+      "version": "0.3.90",
+      "pr": 4745,
+      "area": "work",
+      "text": "Give usage-limit stops the attention dot outside Work"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4734,
+      "area": "phone",
+      "text": "A Chat agent stopped at a limit says when it resets"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4736,
+      "area": "elsewhere",
+      "text": "Dure answers from behind other windows on a busy Mac"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4687,
+      "area": "commandLine",
+      "text": "Dure run --cloud-if-possible lets Dure choose the place"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4731,
+      "area": "work",
+      "text": "Settle box position after show on Windows"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4730,
+      "area": "phone",
+      "text": "Send and withdraw Windows desktop toast notifications"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4691,
+      "area": "work",
+      "text": "An agent cut off by a passing fault says when it goes on"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4659,
+      "area": "work",
+      "text": "An agent at the limit of a group of models goes on with one that has room"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4716,
+      "area": "spaces",
+      "text": "A pane's health hover says what happened in plain words"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4725,
+      "area": "work",
+      "text": "Send schemaVersion 3 for background_work reports"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4613,
+      "area": "work",
+      "text": "Auto chooses an allowed provider when planning a new agent"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4705,
+      "area": "phone",
+      "text": "A cloud agent stays listed while its last turn is unconfirmed"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4712,
+      "area": "work",
+      "text": "Say when compacting or messages eat an agent's time, and suggest it hand off work"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4694,
+      "area": "commandLine",
+      "text": "Dure inspect names the group of models at its limit, and runtime switch takes --model"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4686,
+      "area": "work",
+      "text": "Tell resumed sessions the restart gap and cut-off workflows"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4706,
+      "area": "phone",
+      "text": "Newer versions of a file fold on the phone as in Work"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4695,
+      "area": "work",
+      "text": "A limit stays with the login it stopped, also after a restart"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4616,
+      "area": "work",
+      "text": "The chat offers the account Dure would take first at a limit"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4719,
+      "area": "spaces",
+      "text": "A pane's own window keeps the pane's whole name"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4715,
+      "area": "work",
+      "text": "Show unsupported catalog notice and manual model entry"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4680,
+      "area": "commandLine",
+      "text": "Show and select agents by their current backend names"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4666,
+      "area": "commandLine",
+      "text": "Allow self-scheduled --when-idle account switch and hide non-blocking crons in busy refusals"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4677,
+      "area": "elsewhere",
+      "text": "The files and pipe names of Dure's backend on Windows"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4675,
+      "area": "phone",
+      "text": "Switch a paired phone on or off per server"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4693,
+      "area": "spaces",
+      "text": "A terminal still alerts while Dure's window is hidden"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4707,
+      "area": "work",
+      "text": "Show the limit card for a Claude agent at its limit dialog"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4633,
+      "area": "work",
+      "text": "A used-up quota in an Antigravity Chat reads as a limit"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4711,
+      "area": "work",
+      "text": "An agent's own Chat shows a failed turn once, in one box with a way on"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4670,
+      "area": "work",
+      "text": "An agent that compacts says so, and for how long"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4704,
+      "area": "work",
+      "text": "Follow or close a Claude Cloud turn whose start send was interrupted"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4692,
+      "area": "work",
+      "text": "Answers to messages typed into a terminal come back to Work"
+    },
+    {
+      "version": "0.3.89",
+      "pr": 4658,
+      "area": "work",
+      "text": "A script's dure run doesn't stop at Claude's Code Mode question"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4664,
+      "area": "work",
+      "text": "List Grok Build 2.x models and efforts and pass --reasoning-effort"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4593,
+      "area": "work",
+      "text": "An agent's newer version of a file replaces the earlier one"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4679,
+      "area": "work",
+      "text": "A switch pressed in Work is answered when the agent arrives"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4652,
+      "area": "settings",
+      "text": "The ring's hover shows each limit on its own line, and a login with model groups shows the one with the most room"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4698,
+      "area": "work",
+      "text": "Report Claude's limit dialog in limitsReached with recovery off"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4690,
+      "area": "work",
+      "text": "Work says when a Chat agent's turn failed"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4699,
+      "area": "commandLine",
+      "text": "Dure diagnostics says what it doesn't count and why, and counts from a day on"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4684,
+      "area": "elsewhere",
+      "text": "Direct local folder picker, Beta mode search/copy, and jargon polish"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4590,
+      "area": "phone",
+      "text": "A new agent nobody picked an account for takes the one that would be lost first"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4685,
+      "area": "work",
+      "text": "\"Interrupt and switch now\" names the background work it loses"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4682,
+      "area": "commandLine",
+      "text": "A switch goes on without background work, and no text says that work ended"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4688,
+      "area": "commandLine",
+      "text": "Show idle agents and live issue owners when handing off work"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4667,
+      "area": "elsewhere",
+      "text": "Unify terminal paste and add Linux WebKitGTK file paste"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4629,
+      "area": "work",
+      "text": "A stopped agent's row says why it stays, and folds after a week"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4665,
+      "area": "spaces",
+      "text": "An ended SSH terminal keeps its last lines"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4655,
+      "area": "elsewhere",
+      "text": "Git checkouts, provider start and the phone hub's crate work on Windows"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4660,
+      "area": "elsewhere",
+      "text": "A pane, a Desktop and an agent open in their own window"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4673,
+      "area": "work",
+      "text": "Declutter New run-line summary and surface worktree isolation"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4672,
+      "area": "work",
+      "text": "Clarify WorkSide tabs & composer, add row action button, and surface Command Palette"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4543,
+      "area": "work",
+      "text": "A small ring shows how full the conversation's context is"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4668,
+      "area": "settings",
+      "text": "Manage Dure plugins inside Settings → Agents"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4661,
+      "area": "work",
+      "text": "A lead that asked for attention only isn't woken when a resting child is stopped"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4662,
+      "area": "work",
+      "text": "Add status footer, exit feedback, and retry to sign-in terminal modal"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4676,
+      "area": "commandLine",
+      "text": "--when-idle goes on without background work a person agrees to end"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4584,
+      "area": "work",
+      "text": "A terminal agent and the phone switch the account at a limit too, and the card says when it resets"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4647,
+      "area": "work",
+      "text": "A busy Claude agent keeps taking messages after 128 of them"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4639,
+      "area": "settings",
+      "text": "Manage SSH hosts in Settings → Servers and open SSH terminals from ⌘P"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4612,
+      "area": "work",
+      "text": "An agent restarted on an SSH server keeps its model and effort"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4654,
+      "area": "settings",
+      "text": "Improve newcomer clarity in shortcuts, tooling, and phone pairing"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4538,
+      "area": "work",
+      "text": "A provider that answers late keeps running, and its turn goes on"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4656,
+      "area": "work",
+      "text": "Address P0 newcomer Work launch UX friction (N1–N4)"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4653,
+      "area": "elsewhere",
+      "text": "Polish first-start guidance, DesktopBar copy/controls, and empty states"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4650,
+      "area": "work",
+      "text": "An agent put to rest after a failed turn says that the turn failed"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4624,
+      "area": "elsewhere",
+      "text": "Default to Work-only rail with explicit pinning"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4648,
+      "area": "spaces",
+      "text": "A program that ends in a Space you haven't opened alerts"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4628,
+      "area": "work",
+      "text": "The × on the agent update progress says that it only hides the notice"
+    },
+    {
+      "version": "0.3.87",
+      "pr": 4635,
+      "area": "settings",
+      "text": "Show amber warning ring for partial Antigravity pool exhaustion"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4637,
+      "area": "commandLine",
+      "text": "--when-idle switches an agent whose session has exited"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4614,
+      "area": "elsewhere",
+      "text": "What the backend stands on: a proven pipe, private folders, process limits"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4640,
+      "area": "elsewhere",
+      "text": "Make sign-in terminal URLs plain-clickable and use native dialog for local Antigravity sign-in"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4641,
+      "area": "work",
+      "text": "Add past CLI session import dialog for Work"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4578,
+      "area": "work",
+      "text": "A Claude agent cut off by a lost connection goes on by itself"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4600,
+      "area": "work",
+      "text": "The cause of a lost cloud turn is in the person's language"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4576,
+      "area": "commandLine",
+      "text": "Dure's command line finds and starts its backend on Windows"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4623,
+      "area": "settings",
+      "text": "Everything about agents and their accounts on one page"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4591,
+      "area": "work",
+      "text": "Ask for the step a cloud task is waiting for"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4601,
+      "area": "commandLine",
+      "text": "Dure runs shows how the checks of an agent's pull request stand"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4599,
+      "area": "work",
+      "text": "A server's folder question reaches the paired phone"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4491,
+      "area": "commandLine",
+      "text": "--when-idle says after ten minutes what holds the switch by then"
+    },
+    {
+      "version": "0.3.86",
+      "pr": 4587,
+      "area": "commandLine",
+      "text": "A pane a CLI call moves into a closed pane window is shown"
+    }
+  ]
 }
